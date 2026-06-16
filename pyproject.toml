@@ -1,0 +1,15 @@
+[project]
+name = "nba-wnba-geo-compare"
+version = "0.1.0"
+description = "Scrape NBA/WNBA standings and compare teams by US state"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "plotly>=5.0",
+    "selenium>=4.0",
+    "streamlit>=1.30",
+]
+
+[project.scripts]
+scrape = "scraper:main"
